@@ -1,0 +1,31 @@
+JAK TAM DÁT SVŮJ OBRÁZEK
+========================
+
+Váš obrázek se zobrazí v sekci „Rodinná tradice na živé půdě“ (O nás).
+
+1. KDE HO DÁT
+   - Do této složky:  kramek\pravikov\
+   - (ta samá složka, kde je tento soubor)
+
+2. JAK HO POJMENOVAT
+   - Přesně:  tradice.jpg
+   - Malými písmeny, přípona .jpg
+   - Pokud máte obrázek jako .png, pojmenujte ho:  tradice.png
+     a pak v souboru index.html (v kořenu projektu) nahraďte
+     "pravikov/tradice.jpg" za "pravikov/tradice.png"
+
+3. DŮLEŽITÉ – JAK STRÁNKU OTEVÍRAT
+   - Když stránku otevřete dvojklikem na index.html (soubor v prohlížeči),
+     obrázek ze složky se NEBUDE načítat (bezpečnost prohlížeče).
+   - Spusťte lokální server v složce kramek:
+       npm run dev
+     a otevřete v prohlížeči:  http://localhost:3000
+   - Pak se obrázek z pravikov/tradice.jpg načte správně.
+
+4. KONTROLA
+   - Složka kramek by měla vypadat takto:
+     kramek\
+       index.html
+       pravikov\
+         tradice.jpg    <-- váš obrázek
+         (příp. tradice.png)
